@@ -19,9 +19,9 @@ class Calculator:
         return a * b
     
     def divide(self, a, b):
-        """Divide a by b."""
+        """Divide a by b with improved error handling."""
         if b == 0:
-            raise ValueError("Cannot divide by zero")
+            raise ValueError("Error: Division by zero is not allowed. Please provide a non-zero divisor.")
         return a / b
 
 def main():
