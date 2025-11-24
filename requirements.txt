@@ -1,0 +1,5 @@
+# Python dependencies for VCS Unit 3 Assignment
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
