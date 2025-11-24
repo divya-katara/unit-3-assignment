@@ -1,0 +1,23 @@
+name: Hello GitHub Actions
+
+# This workflow prints "Hello GitHub Actions" on every push
+# Demonstrates Q12 - Simple GitHub Actions workflow
+
+on: [push]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Print greeting
+        run: echo "Hello GitHub Actions"
+      
+      - name: Print timestamp
+        run: echo "Workflow executed at $(date)"
+      
+      - name: Print repository info
+        run: |
+          echo "Repository: ${{ github.repository }}"
+          echo "Branch: ${{ github.ref }}"
+          echo "Triggered by: ${{ github.actor }}"
